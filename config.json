@@ -1,0 +1,12 @@
+{
+  "project": "Dragonfly Biology",
+  "discipline": "Biology",
+  "volume": 3,
+  "repository": "dragonfly-biology-3",
+  "previous_volume": "dragonfly-biology-2",
+  "active_until_full": "dragonfly-biology",
+  "next_volume": "dragonfly-biology-2",
+  "after_next_volume": "dragonfly-biology-3",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
